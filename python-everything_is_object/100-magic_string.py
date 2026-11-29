@@ -1,3 +1,4 @@
+#!/usr/bin/python3
 """
 Write a function that returns a string "BestSchool"
 and is called exactly the number of times
